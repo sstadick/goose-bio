@@ -5,7 +5,7 @@ Bioinformatics data structures and parsers for
 block-indexed interval lookup, streaming FASTA/FASTQ and indexed FASTA readers, and the radix sort
 both interval structures are built with.
 
-**[API reference and examples](API.md)** · [Benchmarks](bench/BIOFAST.md)
+**[Usage guide](https://sstadick.github.io/gooseverse/goose-bio/) · [API reference](https://sstadick.github.io/gooseverse/goose-bio/api/)** · [Benchmarks](bench/BIOFAST.md)
 
 ## Get started
 
