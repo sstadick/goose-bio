@@ -216,7 +216,7 @@ fn overlap<V, F: fn(Interval<V>&)>(tree: IITree<V>&, contig: const u8[:], start:
     let intervals: Interval<V>[:] = tree.intervals[found.offset..found.offset + found.count];
     let count = intervals.len;
 
-    var stack: StackEntry[64];
+    var stack: StackEntry[64] = [StackEntry { .. }; 64];
     var depth = 1;
     stack[0] = StackEntry { x: (1 << found.root_k) - 1, k: found.root_k, left_done: false };
     while depth > 0 {

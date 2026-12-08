@@ -44,7 +44,7 @@ goose build main.goose -O2 -o demo
 
 The examples follow `main`. For reproducible builds, pin the import to a
 [release](https://github.com/sstadick/goose-bio/releases) tag, as in
-`"github.com/sstadick/goose-bio@v0.4.1"`.
+`"github.com/sstadick/goose-bio@v0.4.2"`.
 
 ## Implicit interval tree
 
@@ -221,8 +221,8 @@ documented API and may change or go away.
 
 ## Development
 
-CI pins Goose to `1838de45b8823cac6c3e02a431f0134012212d39`
-(`v2026.4-86-g1838de4`). Use that revision to reproduce the current checks;
+CI pins Goose to `052dc6ff8d749decc0346ee1bb73dc2772385115`
+(`v2026.6`). Use that revision to reproduce the current checks;
 benchmark reports retain the compiler versions used for their measurements.
 The goose-doc tool remains pinned to `bb399143866c0c42268f23c8dfda7a447173f93d`.
 

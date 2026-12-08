@@ -128,11 +128,10 @@ recursive fn radix_sort_inner<V, Key: fn(V) -> T>(slice: V[:], s: u64) {
     // Bucket k occupies slice[begins[k]..ends[k]]. Two tables of 8-byte
     // indices instead of one of begin/end pairs let a lookup scale its index
     // in the address, with no shift on the cycle loop's dependency chain.
-    let begins: i64[1 << RS_MAX_BITS];
-    let ends:   i64[1 << RS_MAX_BITS];
+    let begins: i64[1 << RS_MAX_BITS] = [0; 1 << RS_MAX_BITS];
+    let ends: i64[1 << RS_MAX_BITS] = [0; 1 << RS_MAX_BITS];
 
-    // Phase 1: count digits into ends. Zero in place to avoid a temporary array.
-    for i in 0..size { ends[i] = 0; }
+    // Phase 1: count digits into ends.
     for i in 0..slice.len {
         ends[(ordered_key(Key(slice[i])) >> s) & mask] += 1;
     }

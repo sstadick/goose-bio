@@ -54,7 +54,7 @@ jobs:
         with:
           repository: aardappel/goose
           # Compiler revision verified by the maintenance checks.
-          ref: 1838de45b8823cac6c3e02a431f0134012212d39
+          ref: 052dc6ff8d749decc0346ee1bb73dc2772385115
           path: .ci/goose
           persist-credentials: false
       - name: Check out goose-doc
